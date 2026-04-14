@@ -1,0 +1,222 @@
+* {
+  margin: 0px;
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+.bar-ba-bar {
+  display: flex;
+  justify-content: space-evenly;
+}
+.header {
+  width: 100%;
+  height: 116px;
+  padding: 32px 16px;
+  text-align: center;
+  display: inline-block;
+}
+h1 {
+  font-size: 36px;
+  margin: 10px 0px;
+}
+p {
+  display: inline-block;
+  font-size: 15px;
+  margin: 15px 0px;
+}
+.name {
+  display: inline-block;
+  background-color: black;
+  color: white;
+  font-size: 15px;
+}
+.things {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 40px;
+}
+.veshi {
+  width: 850px;
+  height: 590px;
+  box-shadow:
+    1px 1px 10px grey,
+    -1px -1px 10px grey;
+  gap: 20px;
+  justify-content: center;
+}
+img {
+  width: 100%;
+  height: 45%;
+}
+.titel {
+  width: 612px;
+  height: 93px;
+}
+.date {
+  color: rgba(203, 203, 203, 0.922);
+  font-size: 18px;
+}
+h3 {
+  margin: 10px 16px;
+  font-size: 24px;
+}
+h5 {
+  display: inline-block;
+  font-size: 18px;
+  margin: 10px 0px;
+  margin-left: 16px;
+}
+.text {
+  width: 818px;
+  height: 221px;
+  text-align: justify;
+  font-size: 15px;
+  padding: 0px 16px;
+}
+.text1 {
+  margin: 15px 0px;
+}
+.read {
+  width: 101px;
+  height: 24px;
+  padding: 12px 24px;
+  border: 1px solid gray;
+  display: inline-block;
+  margin-right: 550px;
+}
+.read1 {
+  margin: 0px;
+  font-size: 13px;
+  align-items: center;
+}
+.coments {
+  background-color: black;
+  color: white;
+  display: inline-block;
+}
+.obshiy {
+  width: 850px;
+  height: 54px;
+}
+.me {
+  width: 400px;
+  height: 450px;
+  justify-content: center;
+  box-shadow:
+    1px 1px 10px grey,
+    -1px -1px 10px grey;
+  gap: 20px;
+}
+.me1 {
+  width: 100%;
+  height: 250px;
+}
+h4 {
+  margin: 10px 0px;
+}
+.myname {
+  width: 302px;
+  height: 185px;
+  padding: 0px 16px;
+}
+.things2 {
+  width: 400px;
+  height: 1200px;
+  flex-direction: column;
+  justify-content: space-evenly;
+  gap: 40px;
+}
+.tag {
+  width: 366px;
+  height: 50px;
+  background-color: #cdcdcde2;
+  padding: 8px 16px;
+  box-shadow: -1px -1px 10px gray;
+  border: 1px solid black;
+}
+h4 {
+  margin: 10px 0px;
+}
+.tags {
+  width: 366px;
+  height: 180px;
+  background-color: white;
+  padding: 0px 16px;
+  box-shadow:
+    1px 1px 10px grey,
+    -1px -1px 10px gray;
+  border: 1px solid black;
+}
+.travel {
+  background-color: #000;
+  color: #ffffff;
+  font-size: larger;
+  padding: 4px;
+}
+#box {
+  background-color: #cdcdcde2;
+  padding: 4px;
+}
+.popular {
+  width: 400px;
+  height: 400px;
+  box-shadow:
+    1px 1px 10px gray,
+    -1px -1px 10px grey;
+}
+.lorem {
+  width: 366px;
+  height: 50px;
+  padding: 16px;
+  display: flex;
+  border: 1px solid black;
+}
+#img {
+  width: 50px;
+  height: 50px;
+  margin: 0px 10px;
+}
+.end {
+  width: 100%;
+  height: 130px;
+  padding: 32px 16px;
+  background-color: #000;
+  color: #ffffff;
+}
+.prev {
+  width: 59px;
+  height: 22px;
+  padding: 12px 24px;
+  color: #cdcdcde2;
+  background-color: rgb(49, 49, 49);
+  display: inline-block;
+}
+.Next {
+  width: 59px;
+  height: 22px;
+  padding: 12px 24px;
+  background-color: rgb(18, 18, 18);
+  display: inline-block;
+}
+#name {
+  margin: 0px;
+}
+a {
+  color: #ffffff;
+  display: inline-block;
+}
+.nami {
+  color: #ffffff;
+  display: flex;
+}
+#one {
+  margin: 0px;
+}
+#two {
+  margin: 0px;
+}
+.coment {
+  width: 100px;
+  height: 53px;
+  display: inline-block;
+}
